@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Geometria/Geometria.csproj" />
+  <Project Path="Geometria_Prueba/Geometria_Prueba.csproj" />
+</Solution>
